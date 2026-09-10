@@ -45,7 +45,7 @@ Set `GROQ_API_KEY` and `NEO4J_PASSWORD` in `.env`.
 
 ## Build The Graph
 
-Place the authorized AHD CSV at `data/raw/AHD.csv`. Then run:
+Place the authorized AHD CSV at `data/raw/AHD.csv`. Then run :
 
 ```powershell
 python src\step01_sample_dataset.py --target-rows 10000
